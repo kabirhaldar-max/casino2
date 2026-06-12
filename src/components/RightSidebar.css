@@ -1,0 +1,152 @@
+.right-sidebar {
+  width: 320px;
+  height: calc(100vh - 60px);
+  position: fixed;
+  top: 60px;
+  right: 0;
+  z-index: 30;
+  background-color: #0f131a;
+  padding: 1rem;
+  overflow-y: auto;
+  border-left: 1px solid #1f2937;
+}
+
+.rs-tabs {
+  display: flex;
+  background-color: transparent;
+  gap: 0.5rem;
+}
+
+.rs-tab {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 0.5rem;
+  background: transparent;
+  color: #9ca3af;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.rs-tab.active {
+  background-color: #1f2937;
+  color: #fff;
+}
+
+.rs-tab-sm {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 0.5rem;
+  background: transparent;
+  color: #9ca3af;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+}
+
+.rs-tab-sm.active {
+  color: #fff;
+  border-bottom-color: #f59e0b;
+}
+
+.rs-widget {
+  background-color: #1f2937;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+  min-height: 200px;
+}
+
+.widget-title {
+  color: #6b7280;
+  font-size: 0.875rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.game-thumb {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #6366f1, #d946ef);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.bets-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.empty-icon {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.circle-bg {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #06b6d4, #3b82f6);
+  z-index: 1;
+}
+
+.bets-empty-state p {
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+
+.download-app-banner {
+  background: linear-gradient(135deg, #1e3a8a, #000);
+  border-radius: 8px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  margin-top: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.download-app-banner h4 {
+  color: #f59e0b;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+.download-btn {
+  background-color: #fff;
+  color: #000;
+  font-weight: bold;
+  padding: 0.75rem 1rem;
+  border-radius: 24px;
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 1280px) {
+  .right-sidebar {
+    display: none;
+  }
+}
